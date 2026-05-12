@@ -4,10 +4,42 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>real-estate-tracker-</title>
+    <meta name="description" content="RentFlow Property Management Demo Workspace" />
+    <title>RentFlow - Demo Workspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <style>
+        .initial-loader {
+          min-height: 100svh;
+          display: grid;
+          place-items: center;
+          background: #f4f7f6;
+          font-family: "Inter", sans-serif;
+          color: #285568;
+        }
+        .initial-loader p {
+          font-weight: 800;
+          animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+          0%, 100% { opacity: 1; }
+          50% { opacity: 0.5; }
+        }
+        @media (prefers-color-scheme: dark) {
+          .initial-loader {
+            background: #111820;
+            color: #dbe6e2;
+          }
+        }
+      </style>
+      <div class="initial-loader">
+        <p>Loading RentFlow Demo...</p>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
